@@ -1,0 +1,12 @@
+# build outputs (make 결과물)
+tetris
+tetris.o
+
+# runtime data (게임 중 생성되는 랭킹 파일)
+rank.txt
+
+# OS/editor noise (혹시 생길 수 있는 것들 대비)
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
